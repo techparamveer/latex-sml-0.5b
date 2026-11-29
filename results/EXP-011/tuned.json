@@ -1,0 +1,25 @@
+{
+  "fix": {
+    "n": 27,
+    "exact_norm": 0.4074074074074074,
+    "similarity": 0.9556668179906312,
+    "compile_rate": 0.5555555555555556
+  },
+  "gen": {
+    "n": 25,
+    "exact_norm": 0.0,
+    "similarity": 0.20728173926164672,
+    "compile_rate": 0.76
+  },
+  "fim": {
+    "n": 106,
+    "exact_norm": 0.0,
+    "similarity": 0.15682086718977241
+  },
+  "conv": {
+    "n": 38,
+    "exact_norm": 0.5,
+    "similarity": 0.8885336641518262,
+    "compile_rate": 0.868421052631579
+  }
+}
